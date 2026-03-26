@@ -1,0 +1,99 @@
+<?php 
+include_once("../include/inc_Head.php"); 
+include_once("../gloria/lib/latest.lib.php");
+include G5_BBS_PATH.'/newwin.inc.php';
+?>
+
+</head>
+
+<body>
+    <?php include_once("./inc_Top.php"); ?>
+    <?php include_once("./menu.php"); ?>
+    <div class="wrap main">
+        <div class="section top">
+            <div class="article">
+                <h1><b>GLORIA OPERA</b><br>COMPANY</h1>
+            </div>
+        </div>
+        <div class="swiper slider1">
+            <div class="swiper-wrapper">
+                <!-- <div class="swiper-slide"><img src="../images/main_banner1.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner2.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner3.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner4.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner10.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner5.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner6.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner7.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner8.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner9.png" alt="배너"></div> -->
+                <div class="swiper-slide"><img src="../images/main_banner_carman1.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner_carman2.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner_carman3.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner_carman4.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner_carman5.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner_carman6.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner_carman7.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner_carman8.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner_carman9.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner_carman10.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner_carman11.png" alt="배너"></div>
+                <div class="swiper-slide"><img src="../images/main_banner_carman12.png" alt="배너"></div>
+            </div>
+            <div class="swiper-pagination"></div>
+
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+        </div>
+        <div class="section" id="section1">
+            <div class="article">
+                <div class="title">
+                    <div class="more">역대 공연 포스터<a href="../gloria/bbs/board.php?bo_table=A">More <b>+</b></a></div>
+                    <span>Posters from previous performances</span>
+                    
+                </div>
+                <!-- <img src="../images/main_poster.png"> -->
+                <div class="poster">
+                    <?php echo latest("shop_basic","A",6,30);?>
+                </div>
+				
+            </div>
+        </div>
+
+
+        <div class="section" id="section2">
+            <div class="article">
+                <div class="title">
+                    <div class="more">공연 갤러리<a href="../gloria/bbs/board.php?bo_table=B">More <b>+</b></a></div>
+                    <span>Gallery</span>
+                    
+                </div>
+                <!-- <img src="../images/main_news.png"> -->
+				<?php echo latest("pic_block","B",5,50);?>
+            </div>
+        </div>
+        <div class="section" id="section3">
+            <div class="article">
+                <div class="title">
+                    <div class="more">보도자료<a href="../gloria/bbs/board.php?bo_table=D">More <b>+</b></a></div>
+                    <span>Press Release</span>
+                    
+                </div>
+                <!-- <img src="../images/main_press.png"> -->
+                <?php echo latest("pic_block","D",5,30);?>
+            </div>
+        </div>
+        <div class="section" id="section4">
+            <div class="article">
+                <div class="title">
+                    <div class="more">후원회원</div>
+                    <span>Sponsor Member</span>
+                </div>
+                <p>한국오페라 발전과 순수 예술의 대중화 및 세계화를 위하여<br>함께 하실 회원님을 모십니다.</p>
+                <button type="button" onclick="location.href='sponsor.html'">자세히 보기</button>
+            </div>
+        </div>
+    </div>
+    <?php include_once("../include/inc_Tail.php"); ?>
+</body>
